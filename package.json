@@ -1,0 +1,24 @@
+{
+  "name": "practice-password-validator-jessica-h",
+  "version": "1.0.0",
+  "description": "This project checks if a password:\r - Is at least 8 characters long\r - Has at least one uppercase letter\r - Has at least one number",
+  "main": "password-validator.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jheusler/practice-password-validator-Jessica-H.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jheusler/practice-password-validator-Jessica-H/issues"
+  },
+  "homepage": "https://github.com/jheusler/practice-password-validator-Jessica-H#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
